@@ -1,5 +1,8 @@
 # Open Data — البيانات المفتوحة
 
+**أسئلة يجيبها:** هل تحسّن نصيب الفرد فعلًا؟ ومتى انفصل نمو السكان عن الكهرباء؟
+**Questions it answers:** Did income per person really improve, and when did population growth stop tracking electricity?
+
 برنامج واحد، ملف واحد، يعمل بدون إنترنت: أرقام حقيقية من البنك الدولي لمصر وست دول للمقارنة، برسوم وجداول، ومئة تحليل ومحاكاة مرقّمة، ومحاكاة إلى الأمام بافتراضات يراها المستخدم.
 
 A single-file, offline app: real World Bank data for Egypt and six comparators, with charts, tables, a hundred numbered analyses and simulations, and a forward simulation whose assumptions are always visible.
