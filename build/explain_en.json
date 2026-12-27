@@ -1,0 +1,224 @@
+{
+ "screen:dashboard": {
+  "what": "This page shows the latest figure the World Bank has published for each of ten indicators for Egypt, one card each. Below the cards is a population chart and a table showing which years exist and which are missing.",
+  "analogy": "It works like a car dashboard: every gauge has a name and a unit, and underneath it you can see where the reading came from. Not one vague number floating in the middle of the screen.",
+  "where": "Every figure comes from the World Bank. Under each card you get the indicator code, the year the figure belongs to, the publisher and the date the data was captured. The table below lists the first year, the last year and how many years are missing for each indicator.",
+  "why": "So you can form a picture of the country in half a minute without opening any spreadsheets, and still check any single number yourself."
+ },
+ "screen:series": {
+  "what": "This page shows the indicator you choose, year by year, from 1990 to 2024, for any set of countries you pick. The chart shows the shape; the table lists every year with its figure.",
+  "analogy": "Like a bank statement: the chart shows the direction, the table shows each transaction with its date. Both come from the same records.",
+  "where": "Straight from the World Bank, unchanged. If the Bank publishes no figure for a year, the cell shows “—” and the line skips that year rather than guessing.",
+  "why": "Direction matters more than a single year's number. The chart tells you whether something is rising fast or slowly; the table gives you the figure you can quote or calculate with."
+ },
+ "screen:compare": {
+  "what": "The same indicator across six countries side by side, using the latest year available for each one. The chart is horizontal so the names stay readable, and the table beneath it gives the figure, the year and the years available.",
+  "analogy": "Like putting six cars on the same scale, each with its most recent reading, and writing the date of that reading next to it.",
+  "where": "World Bank data, one indicator across all countries. Each country's year is printed next to its figure, because the years are not always the same.",
+  "why": "So you can see where Egypt actually stands next to comparable countries, instead of looking at its number with nothing to compare it to."
+ },
+ "screen:simulate": {
+  "what": "This section takes the latest measured figure and applies a growth rate you choose, for years into the future. It is not data: it is arithmetic. Base figure multiplied by (1 + growth rate) every year.",
+  "analogy": "Like compound interest in a savings account: you start with an amount, add a percentage every year, and if you change the percentage the result changes while the starting amount does not.",
+  "where": "The base year and base figures come from the World Bank, with the indicator code and year printed. The growth rates come from you or from a default that is shown openly. No figure in this section is presented as a World Bank forecast.",
+  "why": "So you can see the size of a trend: if the population grows 1.7% a year, what happens to electricity and water in 25 years? The numbers show the scale, and the assumption list shows what the arithmetic rests on."
+ },
+ "screen:sources": {
+  "what": "This is the attribution page: who published the data, under which licence, when we captured it, the code for each indicator, the formulas the app uses, and what the app cannot do.",
+  "analogy": "Like the sources page at the end of a research paper: it tells you where every claim came from, so anyone can check it.",
+  "where": "Everything on this page points to the World Bank and its data API, with the capture time written out.",
+  "why": "Because a number with no source cannot carry a decision. This page makes each figure reviewable and states the limits of the projections plainly."
+ },
+ "chart:dash-pop": {
+  "what": "One line showing Egypt's population every year from 1990 to 2024. The last point on the line is the last measured year.",
+  "analogy": "Like drawing your family's size on a piece of paper every year and watching how steeply the line climbs.",
+  "where": "Indicator SP.POP.TOTL from the World Bank, with no missing years for Egypt in this range.",
+  "why": "The shape says something a single number cannot: growth was fast in the 1990s and has eased somewhat in the last decade, but it is still rising every year."
+ },
+ "chart:series": {
+  "what": "Each line is a country. The horizontal axis is years, the vertical axis is the indicator's value in its own unit. If a line jumps a year, no figure is published for that year.",
+  "analogy": "Like drawing six cars on the same sheet of paper to the same scale, rather than each on its own page.",
+  "where": "The same data as the table below the chart, from the World Bank, with nothing smoothed or filled in.",
+  "why": "It shows differences in direction, not just in level: one country climbing fast, one flat, one falling. That is what matters in a comparison."
+ },
+ "chart:compare": {
+  "what": "Horizontal bars, one per country, with the length set by the latest published figure for the chosen indicator. The figure and its year are written beside each bar.",
+  "analogy": "Like measuring six children against the same wall and marking each one, so the difference is visible at a glance.",
+  "where": "World Bank data, one indicator. The year can differ between countries and is printed next to the figure so the two are never confused.",
+  "why": "Visual comparison shows relative size immediately: who is many times higher, who is close to Egypt, who is far lower."
+ },
+ "chart:sim": {
+  "what": "The solid line is measured World Bank data; the dashed line is this app's projection after the base year. The vertical dashed marker shows where the projection starts.",
+  "analogy": "Like drawing the part of a journey you have already walked as a solid line and the road you plan to take as a dotted one.",
+  "where": "Measured part from the World Bank; dashed part computed here with the rates set at the top of the page. The two are never mixed: different shape, different colour.",
+  "why": "So there is no confusion about where the data ends and the forecast begins. Anything built on the dashed part is built on an assumption, and you can see that."
+ },
+ "table:coverage": {
+  "what": "For each indicator: the first and last year the World Bank publishes for Egypt, how many years are missing in between, and the latest value.",
+  "analogy": "Like the index of a notebook: it tells you which pages hold data and which are blank before you start reading.",
+  "where": "Computed from the same data stored inside the app, not from a second source.",
+  "why": "Before relying on an indicator you need to know whether it covers the years that matter to you. This table answers that immediately."
+ },
+ "table:series": {
+  "what": "One row per year, one column per country, and each cell holds the figure or “—” when no figure is published.",
+  "analogy": "Like an attendance sheet: every day and every student, and an empty box means absent, not zero.",
+  "where": "World Bank data as published. “—” means the figure was not published; it does not mean zero and it is not a zero disguised as data.",
+  "why": "So you can copy a figure or run your own calculation, and see for yourself which years have no data instead of mistaking them for zeros."
+ },
+ "table:compare": {
+  "what": "For each country: latest value, the year, the span of years available, and the number of missing years, sorted from highest to lowest.",
+  "analogy": "Like ranking a class by marks while writing the exam date next to each mark, so you know whether they all sat the same exam.",
+  "where": "World Bank figures, one indicator for all countries. The ordering is the app's; the figures are the Bank's.",
+  "why": "A ranking alone misleads when the years differ. Showing the year beside each figure lets you judge whether the comparison is fair."
+ },
+ "table:sim": {
+  "what": "A projection table: the first row is the last genuinely measured year, and every row after it is the app's arithmetic for that year.",
+  "analogy": "Like a household budget for next year: the first line is what you have today, the rest is a forecast resting on the assumption written above it.",
+  "where": "Base from the World Bank; everything after it computed here. Every row after the first carries a projection tag.",
+  "why": "So you can take the numbers into a file or a discussion with the measured and the computed clearly separated."
+ },
+ "ctl:lang": {
+  "what": "The buttons switch every piece of text between Arabic and English immediately. The list beside them sets the language the app opens in next time.",
+  "analogy": "Like the language setting on a phone: all the menus change, but the numbers inside stay exactly the same.",
+  "where": "The app's own text is written twice, in Arabic and English. The figures come from the World Bank and do not change with the language.",
+  "why": "So you can open the app in whichever language you prefer, and show it to someone else in theirs, without touching a single figure."
+ },
+ "ctl:series-ind": {
+  "what": "This list chooses which indicator the chart and table display. All ten come from the World Bank, and each one has a different unit.",
+  "analogy": "Like choosing whether to track blood pressure or blood sugar: same patient, different measurement, different meaning.",
+  "where": "The title and code are taken exactly as the World Bank publishes them, and the unit is printed on the axis and in the table.",
+  "why": "Because two indicators with different units cannot be compared directly. The choice decides what you are actually measuring."
+ },
+ "ctl:series-countries": {
+  "what": "Country buttons: each one adds or removes a country from the chart and the table. At least one country always stays selected.",
+  "analogy": "Like choosing who walks with you: you can drop someone and add someone else, and the road is the same road.",
+  "where": "The six countries are fixed in the app: Egypt, Saudi Arabia, Morocco, Jordan, Turkey and South Africa, all from World Bank data.",
+  "why": "So you can clear the clutter and compare only what matters to you, instead of six lines piled on top of each other."
+ },
+ "ctl:compare-ind": {
+  "what": "Chooses which indicator the country comparison displays.",
+  "analogy": "Like choosing the basis on which you compare cities: population or average income.",
+  "where": "The same ten World Bank indicators, using each country's latest available year.",
+  "why": "The comparison changes completely with the indicator: a country can be large in population and small in income per person."
+ },
+ "ctl:export": {
+  "what": "Downloads a CSV file with every year and every country for the chosen indicator, together with the indicator code, its name, the unit, the source and the snapshot date.",
+  "analogy": "Like taking a printed statement from the machine instead of photographing the screen with your phone.",
+  "where": "From the data stored inside the app, with no internet needed. The file opens in Excel.",
+  "why": "So you can run your own calculations or put the figures in a presentation, and keep a copy you can revisit later."
+ },
+ "ctl:sim-country": {
+  "what": "Chooses the country the simulation starts from. The base figures and the base years change with the country.",
+  "analogy": "Like choosing which car to test for fuel use: each car brings its own numbers.",
+  "where": "Base year and measured figures come from the World Bank for that country and are listed in the assumptions panel.",
+  "why": "The same growth rate produces very different results depending on the country's starting size and starting figure."
+ },
+ "ctl:sim-horizon": {
+  "what": "The year the projection stops at: 2030, 2035, 2040, 2050 or 2060.",
+  "analogy": "Like deciding how far along the road to look: one hour ahead or five hours ahead. Same speed, different distance.",
+  "where": "Your choice; no external source. Its effect shows in every figure and in the chart.",
+  "why": "Each extra year compounds, and the gap between 2030 and 2060 is enormous even at a small growth rate."
+ },
+ "ctl:sim-pop": {
+  "what": "The population growth rate the projection uses. The default is the latest measured value of that country's population growth indicator.",
+  "analogy": "Like the interest rate on a savings account: 1% and 3% look close and behave very differently over twenty years.",
+  "where": "The default comes from SP.POP.GROW at the World Bank for the latest available year, and is labelled as such. If you change it, the app says the value is yours.",
+  "why": "This is the strongest assumption in the whole simulation: half a percentage point changes the population 25 years out by millions of people."
+ },
+ "ctl:sim-elec": {
+  "what": "The yearly change in electricity use per person. The default is zero, meaning each person keeps using what they use today.",
+  "analogy": "If everyone in a household uses the same amount and the household gains members, the electricity bill rises in step with the number of people.",
+  "where": "No World Bank figure describes the future, so this is your assumption, and the app shows it plainly in the assumptions panel.",
+  "why": "Flat per-person use and 2% annual growth are the difference between a predictable number and one that roughly doubles within 35 years."
+ },
+ "ctl:sim-co2": {
+  "what": "The yearly change in carbon dioxide emissions per person. The default is zero.",
+  "analogy": "If each person burns the same amount of fuel every year and the country gains people, total exhaust rises with them.",
+  "where": "Your assumption, not a World Bank forecast. The measured base and its year come from the emissions indicator and are printed alongside.",
+  "why": "It makes visible that total emissions rise even when no individual changes behaviour, simply because there are more people."
+ },
+ "method:source": {
+  "what": "The source record: who published the data, which interface it was pulled from, the licence, when it was captured, and the Bank's own last update.",
+  "analogy": "Like a receipt: shop name, date, item. Without it the number cannot be settled against anything.",
+  "where": "World Bank Open Data, API v2, CC BY 4.0 licence, with the capture timestamp written out.",
+  "why": "So anyone can confirm the figures come from a known source and pull the same data again if they want to."
+ },
+ "method:indicators": {
+  "what": "The ten indicators with their titles, codes, units and the Bank's last update date.",
+  "analogy": "Like the ingredient list on a medicine box: each ingredient named with its amount.",
+  "where": "Titles and codes are taken exactly as published, with no translation that shifts the meaning. The Arabic text is explanatory; the code is the reference.",
+  "why": "The code is what lets you find the same indicator at the Bank or in any other tool, whatever language the interface is in."
+ },
+ "method:formula": {
+  "what": "Every formula is written out: how population, electricity, water and emissions are projected. Nothing is hidden.",
+  "analogy": "Like a recipe: ingredients and steps written down, so you can reproduce the same dish in your own kitchen.",
+  "where": "The arithmetic is the app's; the inputs are the World Bank's. The line between the two is drawn on the same page.",
+  "why": "A projection you cannot recompute yourself is not one you should rely on for a decision."
+ },
+ "method:limits": {
+  "what": "The limits: the Bank itself may publish modelled values for some years, the freshwater indicator counts internal resources only, some series end before 2024, and the projection is simple arithmetic.",
+  "analogy": "Like the warnings on a device: not defects, just the boundaries of correct use.",
+  "where": "Taken from each indicator's definition at the World Bank and from how this app computes.",
+  "why": "So a figure is not used outside its meaning: Egypt's low internal freshwater figure does not mean Egypt has no water, because Nile water counts as external under this definition."
+ },
+ "ind:SP.POP.TOTL": {
+  "what": "The number of people living in a country in a given year, as estimated by the World Bank from official censuses and United Nations data. The figure is for the end of the year, not for a specific day.",
+  "analogy": "Like counting the people in your household once a year to see whether it grew. The difference is scale: a country has millions, so the count is an estimate rather than a hand count.",
+  "where": "Indicator SP.POP.TOTL at the World Bank, 1990 to 2024 for Egypt with no missing years. Every figure in the app has its year printed beside it.",
+  "why": "Every service is planned against the number of people: schools, hospitals, water, electricity, transport. It is also the denominator used to turn any total into a per-person figure."
+ },
+ "ind:SP.POP.GROW": {
+  "what": "The percentage increase in population in one year compared with the year before.",
+  "analogy": "If a household had 100 people and has 102 a year later, it grew 2% that year. The same idea applies to a country.",
+  "where": "Indicator SP.POP.GROW at the World Bank, computed from the same population figures, 1990 to 2024 for Egypt.",
+  "why": "The difference between 1.7% and 0.7% is large: at 1.7% a population doubles in about 41 years, at 0.7% it takes about 100. This figure is the most important assumption on the simulation page."
+ },
+ "ind:SP.URB.TOTL.IN.ZS": {
+  "what": "The share of people living in cities and towns, as a percentage of the total population.",
+  "analogy": "Like saying that four out of every ten people in a family live in the city and six in the village. The share describes the overall shape without naming anyone.",
+  "where": "Indicator SP.URB.TOTL.IN.ZS at the World Bank, 1990 to 2024 for Egypt. The Bank uses its own definition of what counts as urban, so the figures may not match a national statistics office definition.",
+  "why": "Cities absorb the pressure on housing, transport, water and sewerage. A rising urban share means that pressure concentrates into a smaller area."
+ },
+ "ind:NY.GDP.PCAP.CD": {
+  "what": "The average share of gross domestic product per person, in current US dollars: everything the country produced in the year divided by its population.",
+  "analogy": "Like adding up a household's income for the year and dividing by the number of people in it. The result describes the average, not anyone's actual situation.",
+  "where": "Indicator NY.GDP.PCAP.CD at the World Bank, 1990 to 2024 for Egypt. It is in current dollars, so exchange rates and inflation move it.",
+  "why": "It is used to compare living standards, but you have to know its limits: it is an average, not a distribution, and it moves with the exchange rate. A higher dollar figure does not by itself mean people are better off."
+ },
+ "ind:EG.ELC.ACCS.ZS": {
+  "what": "The percentage of the population with access to electricity in their dwelling.",
+  "analogy": "Like counting how many houses on a street have a working light, then dividing by the number of houses.",
+  "where": "Indicator EG.ELC.ACCS.ZS at the World Bank. For Egypt the data runs from 1992 to 2024; other countries start at different years (Turkey 2000, South Africa 1996).",
+  "why": "It measures connection, not adequacy or reliability. 100% means the grid reaches everyone, not that power is guaranteed all day."
+ },
+ "ind:EG.USE.ELEC.KH.PC": {
+  "what": "Average electricity consumption per person per year, in kilowatt hours.",
+  "analogy": "A 1.5 horsepower air conditioner running for an hour uses roughly 1.5 kWh. Egypt's figure of about 1,555 kWh per person per year is equivalent to running such a unit for roughly 1,000 hours a year.",
+  "where": "Indicator EG.USE.ELEC.KH.PC at the World Bank, 1990 to 2024 for Egypt. It measures consumption, not generating capacity, and says nothing about where the electricity comes from.",
+  "why": "It links population to the demand for electricity and the fuel behind it. Multiply it by the population and you get total energy needed, which is exactly what the simulation section computes."
+ },
+ "ind:EG.FEC.RNEW.ZS": {
+  "what": "The share of renewable energy in total final energy consumption, which covers electricity but also fuel, transport and industry.",
+  "analogy": "Out of every 100 units of energy the country uses, how many come from sun, wind, water or waste? The rest is fossil fuel.",
+  "where": "Indicator EG.FEC.RNEW.ZS at the World Bank. For Egypt the latest available year is 2021, so this series is shorter than the others; the app prints the year beside the figure and never extends the series.",
+  "why": "It is the measure of movement away from fossil fuels. Egypt's latest figure is about 6%, meaning most energy still comes from non-renewable sources."
+ },
+ "ind:ER.H2O.INTR.PC": {
+  "what": "Renewable internal freshwater resources per person per year: rain, rivers and groundwater generated inside the country's borders, in cubic metres.",
+  "analogy": "Like measuring the water from your own household well and dividing it among the people living there. Water arriving from across the border, such as the Nile, is not counted in this indicator.",
+  "where": "Indicator ER.H2O.INTR.PC at the World Bank; the latest year for Egypt is 2022. Egypt's figure is about 8.9 m³ per person per year, far below Morocco and Turkey in the same app.",
+  "why": "It ties a natural resource to population. The low Egyptian figure comes from the definition, internal resources only, while the country's real supply depends on water from outside. Using the number without that context misleads."
+ },
+ "ind:EN.GHG.CO2.PC.CE.AR5": {
+  "what": "Average carbon dioxide emissions per person per year, in tonnes, from fuel combustion and industrial processes, excluding land-use change.",
+  "analogy": "Every litre of petrol burned releases roughly 2.3 kg of CO2. Egypt's figure of about 2.5 tonnes per person per year is roughly the equivalent of a thousand litres of petrol, a little more.",
+  "where": "Indicator EN.GHG.CO2.PC.CE.AR5 at the World Bank, 1990 to 2024 for Egypt. This code replaced the retired EN.ATM.CO2E.PC, and the app uses the current one.",
+  "why": "It links energy to climate, and because it is per person it allows comparison between countries of very different sizes."
+ },
+ "ind:SP.DYN.LE00.IN": {
+  "what": "The number of years a newborn would be expected to live if today's death rates stayed unchanged for a lifetime.",
+  "analogy": "Not anyone's actual lifespan, but the average across a whole society under fixed conditions. Like saying: on average, people here live this many years.",
+  "where": "Indicator SP.DYN.LE00.IN at the World Bank, 1990 to 2024 for Egypt. Egypt's figure is about 71.8 years.",
+  "why": "It is a quick summary of public health, nutrition and care. Twenty years of improvement here says something more important than any single economic figure."
+ }
+}
